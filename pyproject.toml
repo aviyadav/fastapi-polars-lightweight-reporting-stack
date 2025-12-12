@@ -1,0 +1,13 @@
+[project]
+name = "fastapi-pandas-lightweight-reporting-stack"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.124.3",
+    "polars>=1.36.1",
+    "psutil>=7.1.3",
+    "pyarrow>=22.0.0",
+    "uvicorn>=0.38.0",
+]
